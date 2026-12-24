@@ -43,7 +43,7 @@
     "conventional-changelog-conventionalcommits": "10.4.3",
     "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "prettier": "3.10.3",
     "semantic-release": "26.0.2",
     "typescript": "6.0.3",
